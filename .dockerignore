@@ -1,0 +1,14 @@
+node_modules
+npm-debug.log
+.env
+.git
+.gitignore
+README.md
+docs
+.vscode
+.idea
+*.md
+!package.json
+.DS_Store
+coverage
+.nyc_output
